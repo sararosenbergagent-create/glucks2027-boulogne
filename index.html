@@ -1226,7 +1226,7 @@ function carteBV(i,court){const b=B[i],s=STAT[b._statut],al=alertes(b),c=cibles(
    ${signalMacronPP(b)===2?`<div class="ligne"><span class="pastille p-sec" style="margin-top:2px;white-space:normal;font-weight:500">Bonus de classement : Macron 2022 (1er tour) et liste PS-PP 2024 au-dessus de la ville</span></div>`:""}
    ${(b.groupe_cible||[]).length?`<div class="ligne"><span class="pastille p-sec" style="margin-top:2px;white-space:normal;max-width:100%">${b.groupe_cible.includes("B")?"Très diplômés, extrême droite faible":"Droite et centre hauts, extrême droite faible"} · à garder pour un éventuel second tour</span></div>`:""}
    <div class="ligne">${IC.cible}<span><b>Ici :</b> ${c.map(x=>x.t).join(" · ")}</span></div>
-   ${al.length?`<div class="ligne">${IC.stop}<span><b>Ne pas s'attarder :</b> ${al.map(a=>a.t).join(" · ")}</span></div>`:""}
+   ${al.length?`<div class="ligne">${IC.stop}<span><b>Pour information :</b> ${al.map(a=>a.t).join(" · ")}</span></div>`:""}
    <div class="etape4"><span class="n">4</span>Étape 4 : plus de détails <span aria-hidden="true">→</span></div></div>`;}
 const ADM_H="17c9e2385372504b561d2fad277745ef5aa9f54ffffd971e05f32c2724b051ab";
 let ADM_OK=false;
